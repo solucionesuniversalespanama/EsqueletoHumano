@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anatomía de la Columna Vertebral - Vista Lateral</title>
+    <link rel="stylesheet" href="css/pages/columnatoracicas.css">
+    <link rel="stylesheet" href="../css/site-navigation.css">
+    <script src="../js/site-navigation.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🦴 ANATOMÍA DE LA COLUMNA VERTEBRAL</h1>
+            <p>Vista Lateral Derecha - Estructuras y Articulaciones</p>
+        </div>
+
+        <div class="main-content">
+            <div class="image-container">
+                <img src="images/columnatoracicaysuspartes.jpeg" 
+                     alt="Vista lateral de la columna torácica y sus estructuras" 
+                     class="main-image" 
+                     id="mainImage"
+                     onclick="openFullscreen()">
+                <p class="zoom-text">Haz clic en la imagen para verla en pantalla completa</p>
+            </div>
+
+            <div class="buttons-grid">
+                <button class="info-button" onclick="showInfo('vertebrasT1-T4')">Vértebras T1-T4</button>
+                <button class="info-button" onclick="showInfo('vertebrasT5-T8')">Vértebras T5-T8</button>
+                <button class="info-button" onclick="showInfo('vertebrasT9-T12')">Vértebras T9-T12</button>
+                <button class="info-button" onclick="showInfo('vertebrasT10-T12')">Vértebras T10-T12</button>
+                <button class="info-button" onclick="showInfo('vertebrasT11-T12')">Vértebras T11-T12</button>
+                <button class="info-button" onclick="showInfo('apofisisEspinosa')">Apófisis Espinosa</button>
+                <button class="info-button" onclick="showInfo('apofisisArticularInferior')">Apófisis Articular Inferior</button>
+                <button class="info-button" onclick="showInfo('apofisisArticularSuperior')">Apófisis Articular Superior</button>
+                <button class="info-button" onclick="showInfo('apofisisTransversa')">Apófisis Transversa</button>
+                <button class="info-button" onclick="showInfo('articulacionCigapofisaria')">Articulación Cigapofisaria</button>
+                <button class="info-button" onclick="showInfo('escotaduraVertebral')">Escotadura Vertebral</button>
+                <button class="info-button" onclick="showInfo('fositaCostal')">Fosita Costal</button>
+                <button class="info-button" onclick="showInfo('carillaArticular')">Carilla Articular Inferior</button>
+                <button class="info-button" onclick="showInfo('articulacionesCostotransversas')">Articulaciones Costotransversas</button>
+                <button class="info-button" onclick="showInfo('articulacionesCostovertebrales')">Articulaciones Costovertebrales</button>
+                <button class="info-button" onclick="showInfo('carillasArticulares')">Carillas Articulares</button>
+                <button class="info-button" onclick="showInfo('semicarillasArticulares')">Semicarillas Articulares</button>
+            </div>
+
+            <button class="back-button" onclick="goBack()">← Regresar</button>
+        </div>
+    </div>
+
+    <!-- Modal para pantalla completa -->
+    <div class="fullscreen-modal" id="fullscreenModal">
+        <button class="close-button" onclick="closeFullscreen()">✕ Cerrar</button>
+        <img src="" alt="Imagen en pantalla completa" class="fullscreen-image" id="fullscreenImage">
+    </div>
+
+    <!-- Modal para información -->
+    <div class="info-modal" id="infoModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeInfo()">✕</button>
+            <h2 class="modal-title" id="modalTitle"></h2>
+            <div class="modal-text" id="modalText"></div>
+        </div>
+    </div>
+
+    <script src="js/pages/columnatoracicas.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cóccix - Anatomía</title>
+    <link rel="stylesheet" href="css/pages/huesococcyx.css">
+    <link rel="stylesheet" href="../css/site-navigation.css">
+    <script src="../js/site-navigation.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <button class="back-button" onclick="goBack()">← Regresar</button>
+            <h1 class="title">CÓCCIX</h1>
+            <div></div>
+        </div>
+
+        <div class="image-container">
+            <img src="images/coccyxim.jpeg" 
+                 alt="Cóccix - Anatomía" 
+                 class="main-image" 
+                 onclick="openFullscreen()">
+        </div>
+
+        <div class="definition">
+            <h3>Definición del Cóccix</h3>
+            <p><strong>El cóccix</strong> es un hueso pequeño y triangular ubicado en la parte inferior de la columna vertebral, formado por la fusión de 3 a 5 vértebras coccígeas (generalmente 4). También conocido como "rabadilla" o "hueso de la cola".</p>
+            <p><strong>Función:</strong> Proporciona apoyo estructural al sentarse, sirve como punto de inserción para músculos del suelo pélvico, ligamentos y tendones importantes para la función intestinal, urinaria y reproductiva.</p>
+            <p><strong>Ubicación:</strong> Se articula superiormente con el sacro a través de la articulación sacrococcígea, formando la parte terminal de la columna vertebral.</p>
+        </div>
+
+        <div class="buttons-container">
+            <button class="bone-button" onclick="openModal('cocc1')">Primera Vértebra Coccígea (Cocc 1)</button>
+            <button class="bone-button" onclick="openModal('cocc2')">Segunda Vértebra Coccígea (Cocc 2)</button>
+            <button class="bone-button" onclick="openModal('cocc3')">Tercera Vértebra Coccígea (Cocc 3)</button>
+            <button class="bone-button" onclick="openModal('cocc4')">Cuarta Vértebra Coccígea (Cocc 4)</button>
+            <button class="bone-button" onclick="openModal('cuernos')">Cuernos Coccígeos</button>
+        </div>
+    </div>
+
+    <!-- Modal para información detallada -->
+    <div id="infoModal" class="modal">
+        <div class="modal-content">
+            <button class="close-button" onclick="closeModal()">Cerrar</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <!-- Modal para pantalla completa -->
+    <div id="fullscreenModal" class="fullscreen-modal">
+        <button class="fullscreen-close" onclick="closeFullscreen()">Cerrar</button>
+        <div class="fullscreen-content">
+            <img src="images/coccyxim.jpeg" 
+                 alt="Cóccix - Vista completa" 
+                 class="fullscreen-image">
+        </div>
+    </div>
+
+    <script src="js/pages/huesococcyx.js" defer></script>
+</body>
+</html>

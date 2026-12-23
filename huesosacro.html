@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anatomía del Hueso Sacro</title>
+    <link rel="stylesheet" href="css/pages/huesosacro.css">
+    <link rel="stylesheet" href="../css/site-navigation.css">
+    <script src="../js/site-navigation.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <button class="back-button" onclick="goBack()">← Regresar</button>
+            <h1>Hueso Sacro</h1>
+        </div>
+
+        <div class="main-content">
+            <div class="image-container">
+                <img src="images/sacro.png" 
+                     alt="Hueso Sacro" 
+                     class="sacro-image" 
+                     onclick="openFullscreen()">
+            </div>
+
+            <div class="definition-section">
+                <h2>Definición del Hueso Sacro</h2>
+                <div class="definition-text">
+                    <p>El hueso sacro es un hueso triangular grande y plano situado en la base de la columna vertebral. Se forma por la fusión de cinco vértebras sacras (S1-S5) y constituye la pared posterior de la pelvis. El sacro se articula superiormente con la quinta vértebra lumbar (L5) y lateralmente con los huesos ilíacos de la pelvis, formando las articulaciones sacroilíacas.</p>
+                    
+                    <p>Este hueso es fundamental para la transmisión del peso corporal desde la columna vertebral hacia las extremidades inferiores a través de la pelvis. Su forma triangular invertida y su posición estratégica le permiten soportar el peso del tronco y distribuirlo eficientemente hacia las piernas.</p>
+                </div>
+            </div>
+
+            <div class="buttons-container">
+                <button class="part-button" onclick="showInfo('ala')">Ala del Sacro</button>
+                <button class="part-button" onclick="showInfo('promontorio')">Promontorio</button>
+                <button class="part-button" onclick="showInfo('canal')">Canal Sacro</button>
+                <button class="part-button" onclick="showInfo('proceso')">Proceso Articular Superior</button>
+                <button class="part-button" onclick="showInfo('foramina-anterior')">Forámenes Sacros Anteriores</button>
+                <button class="part-button" onclick="showInfo('foramina-posterior')">Forámenes Sacros Posteriores</button>
+                <button class="part-button" onclick="showInfo('hiato')">Hiato Sacro</button>
+                <button class="part-button" onclick="showInfo('cornua')">Cuernos Sacros</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para información de partes -->
+    <div id="infoModal" class="modal">
+        <div class="modal-content">
+            <button class="close-button" onclick="closeModal()">×</button>
+            <h3 id="modalTitle"></h3>
+            <p id="modalText"></p>
+        </div>
+    </div>
+
+    <!-- Modal para imagen en pantalla completa -->
+    <div id="fullscreenModal" class="fullscreen-modal">
+        <button class="fullscreen-close" onclick="closeFullscreen()">Cerrar</button>
+        <div class="fullscreen-content">
+            <img src="images/sacro.png" 
+                 alt="Hueso Sacro" 
+                 class="fullscreen-image">
+        </div>
+    </div>
+
+    <script src="js/pages/huesosacro.js" defer></script>
+</body>
+</html>
